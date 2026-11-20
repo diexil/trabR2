@@ -14,7 +14,7 @@ if [ "$MODO" = "1" ]; then
     ARGS=""
     echo "gerando $N clientes:"
     for k in $(seq 1 $N); do
-        tempo=$(( (RANDOM % 10) + 1 ))          # tempo aleatorio entre 1 e 10s
+        tempo=$(( (RANDOM % 30) + 1 ))          # tempo aleatorio entre 1 e 30s
         ARGS="$ARGS $k $tempo"                   # id = k (sequencial)
         echo "   -> cliente id=$k, tempo=${tempo}s"
     done

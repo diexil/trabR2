@@ -1,6 +1,8 @@
+from asyncio import sleep
 import socket
 import sys
 import threading
+import time
 
 TAM_FILA = 50
 TAM_MAX = 1024*10
@@ -19,8 +21,14 @@ def atende_conexao(connfd, cliente_addr):
 
             print(f"[SERVIDOR] Mensagem recebida: {buffer}")
 
-            # Envia a mesma mensagem 
-            connfd.sendall(buffer)
+            tempo = int(buffer.decode().split()[1])  # extrai o tempo da mensagem
+            print(f"[SERVIDOR] dormindo por {tempo} segundos...")
+            time.sleep(tempo)  # simula o processamento da mensagem
+            id_cliente = buffer.decode().split()[0]  # extrai o id do cliente
+
+            print(f"[SERVIDOR] terminei de processar o cliente {id_cliente}")
+
+            connfd.sendall(b'ok')
 
     finally:
         connfd.close()

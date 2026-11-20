@@ -2,6 +2,7 @@ import socket
 import sys
 import threading
 import time
+from datetime import datetime
 
 TAM_MAX = 1024*10
 
@@ -11,14 +12,15 @@ def cliente(id_cliente, tempo, porta):
         cliente = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
         cliente.connect(('127.0.0.1', porta))
         
-        cliente.sendall(buffer)
+        cliente.sendall(f'{id_cliente} {tempo}'.encode())
 
-        time.sleep(tempo)
+        resposta = cliente.recv(TAM_MAX)
 
         # se formos fazer o envio de mais de uma mensagem do mesmo cliente, vai ter que ter um loop aqui
 
         cliente.close()
-        print(f"[CARGA] cliente {id_cliente} rodou por {tempo}s")
+        agora = datetime.now().strftime('%H:%M:%S')
+        print(f"[{agora}] [CARGA] cliente {id_cliente} rodou por {tempo}s")
 
     except Exception as e:
         print(f"[CARGA] cliente {id_cliente} erro: {e}")
