@@ -7,7 +7,8 @@ import time
 import builtins
 
 TAM_FILA = 50
-TAM_MAX = 1024*10
+TAM_MAX = 1024 * 10
+
 
 def print(*args, **kwargs):
     agora = datetime.now().strftime('%H:%M:%S')
@@ -19,7 +20,7 @@ def atende_conexao(connfd, cliente_addr, porta):
 
     try:
         while True:
-            # Recebe dados do cliente, obs essa funcao eh bloqueante 
+            # Recebe dados do cliente, obs essa funcao eh bloqueante
             buffer = connfd.recv(TAM_MAX)
 
             if not buffer:
@@ -42,19 +43,20 @@ def atende_conexao(connfd, cliente_addr, porta):
         connfd.close()
         print(f"[SERVIDOR] Conexão com {cliente_addr} encerrada.")
 
+
 def main():
 
     if len(sys.argv) != 2:
-            print(f"Uso correto: {sys.argv[0]} <porta>")
-            sys.exit(1)
+        print(f"Uso correto: {sys.argv[0]} <porta>")
+        sys.exit(1)
 
     porta = int(sys.argv[1])
 
     # Cria socket TCP (IPv4 + TCP)
     servidor = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     servidor.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-    
-    servidor.bind(('', porta))
+
+    servidor.bind(("", porta))
 
     servidor.listen(TAM_FILA)
 
@@ -68,5 +70,5 @@ def main():
         pass
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
