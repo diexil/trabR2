@@ -27,7 +27,7 @@ def cliente(id_cliente, tempo, porta):
 def main():
 
     if len(sys.argv) < 4:
-        print(f"Uso: {sys.argv[0]} <porta_lb> <id1> <tempo1> [<id2> <tempo2> ...]")
+        print(f"Uso: {sys.argv[0]} <porta_lb> <id1> <tempo1> <id2> <tempo2> ...")
         sys.exit(1)
 
     porta = int(sys.argv[1]) 

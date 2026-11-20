@@ -1,0 +1,7 @@
+[LB] ouvindo na porta 8080
+[LB] cliente conectado: ('127.0.0.1', 51028)
+[LB] cliente conectado: ('127.0.0.1', 51030)
+[LB] cliente conectado: ('127.0.0.1', 51042)[LB] cliente ('127.0.0.1', 51028) será atendido pelo servidor 127.0.0.1:9001
+
+[LB] cliente ('127.0.0.1', 51030) será atendido pelo servidor 127.0.0.1:9002[LB] cliente ('127.0.0.1', 51042) será atendido pelo servidor 127.0.0.1:9003
+

@@ -1,0 +1,1 @@
+[MONITOR] sondando [9001, 9002, 9003], avisando a tabela na 7000
