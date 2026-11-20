@@ -11,8 +11,9 @@ TAM_MAX = 1024 * 10
 
 
 def print(*args, **kwargs):
-    agora = datetime.now().strftime('%H:%M:%S')
+    agora = datetime.now().strftime("%H:%M:%S")
     builtins.print(f"[{agora}]", *args, **kwargs)
+
 
 def atende_conexao(connfd, cliente_addr, porta):
 
@@ -29,7 +30,9 @@ def atende_conexao(connfd, cliente_addr, porta):
             tempo = int(buffer.decode().split()[1])
             cliente = buffer.decode().split()[0]
 
-            print(f"[SERVIDOR] Mensagem recebida de {cliente} para dormir {tempo} segundos.")
+            print(
+                f"[SERVIDOR] Mensagem recebida de {cliente} para dormir {tempo} segundos."
+            )
 
             tempo = int(buffer.decode().split()[1])  # extrai o tempo da mensagem
             print(f"[SERVIDOR] dormindo por {tempo} segundos...")
@@ -66,7 +69,9 @@ def main():
         connfd, cliente_addr = servidor.accept()
 
         # cria uma thread nova para a conexao nova, tudo que chegar dela vai ser processado em atende_conexao
-        threading.Thread(target=atende_conexao, args=(connfd, cliente_addr, porta)).start()
+        threading.Thread(
+            target=atende_conexao, args=(connfd, cliente_addr, porta)
+        ).start()
         pass
 
 
