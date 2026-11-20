@@ -1,113 +1,55 @@
 [servidor] ouvindo na porta 9002
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 42788)
-[SERVIDOR] Conexão com ('127.0.0.1', 42788) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 42800)
-[SERVIDOR] Conexão com ('127.0.0.1', 42800) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 42802)
-[SERVIDOR] Conexão com ('127.0.0.1', 42802) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 37002)
-[SERVIDOR] Conexão com ('127.0.0.1', 37002) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 37006)
-[SERVIDOR] Conexão com ('127.0.0.1', 37006) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 37016)
-[SERVIDOR] Conexão com ('127.0.0.1', 37016) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 37018)
-[SERVIDOR] Conexão com ('127.0.0.1', 37018) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 37030)
-[SERVIDOR] Conexão com ('127.0.0.1', 37030) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 33848)
-[SERVIDOR] Conexão com ('127.0.0.1', 33848) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 33862)
-[SERVIDOR] Conexão com ('127.0.0.1', 33862) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 33864)
-[SERVIDOR] Conexão com ('127.0.0.1', 33864) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 33870)
-[SERVIDOR] Conexão com ('127.0.0.1', 33870) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 33880)
-[SERVIDOR] Conexão com ('127.0.0.1', 33880) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 58072)
-[SERVIDOR] Conexão com ('127.0.0.1', 58072) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 58076)
-[SERVIDOR] Conexão com ('127.0.0.1', 58076) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 58078)
-[SERVIDOR] Conexão com ('127.0.0.1', 58078) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 58092)
-[SERVIDOR] Conexão com ('127.0.0.1', 58092) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 58096)
-[SERVIDOR] Conexão com ('127.0.0.1', 58096) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 57220)
-[SERVIDOR] Conexão com ('127.0.0.1', 57220) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 57232)
-[SERVIDOR] Conexão com ('127.0.0.1', 57232) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 57248)
-[SERVIDOR] Conexão com ('127.0.0.1', 57248) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 57254)
-[SERVIDOR] Conexão com ('127.0.0.1', 57254) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 57268)
-[SERVIDOR] Conexão com ('127.0.0.1', 57268) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35438)
-[SERVIDOR] Conexão com ('127.0.0.1', 35438) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35446)
-[SERVIDOR] Conexão com ('127.0.0.1', 35446) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35458)
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43702)
+[SERVIDOR] Conexão com ('127.0.0.1', 43702) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43716)
+[SERVIDOR] Conexão com ('127.0.0.1', 43716) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43718)
 [SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35460)
-[SERVIDOR] Conexão com ('127.0.0.1', 35460) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35464)
-[SERVIDOR] Conexão com ('127.0.0.1', 35464) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 35478)
-[SERVIDOR] Conexão com ('127.0.0.1', 35478) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 38630)
-[SERVIDOR] Conexão com ('127.0.0.1', 38630) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 38640)
-[SERVIDOR] Conexão com ('127.0.0.1', 38640) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 38646)
-[SERVIDOR] Conexão com ('127.0.0.1', 38646) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 38660)
-[SERVIDOR] Conexão com ('127.0.0.1', 38660) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 38674)
-[SERVIDOR] Conexão com ('127.0.0.1', 38674) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41820)
-[SERVIDOR] Conexão com ('127.0.0.1', 41820) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41834)
-[SERVIDOR] Conexão com ('127.0.0.1', 41834) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41844)
-[SERVIDOR] Conexão com ('127.0.0.1', 41844) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41850)
-[SERVIDOR] Conexão com ('127.0.0.1', 41850) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41854)
-[SERVIDOR] Conexão com ('127.0.0.1', 41854) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 45250)
-[SERVIDOR] Conexão com ('127.0.0.1', 45250) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 45254)
-[SERVIDOR] Conexão com ('127.0.0.1', 45254) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 45260)
-[SERVIDOR] Conexão com ('127.0.0.1', 45260) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 45276)
-[SERVIDOR] Conexão com ('127.0.0.1', 45276) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 45284)
-[SERVIDOR] Conexão com ('127.0.0.1', 45284) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41396)
-[SERVIDOR] Conexão com ('127.0.0.1', 41396) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41406)
-[SERVIDOR] Conexão com ('127.0.0.1', 41406) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41408)
-[SERVIDOR] Conexão com ('127.0.0.1', 41408) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41414)
-[SERVIDOR] Conexão com ('127.0.0.1', 41414) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 41416)
-[SERVIDOR] Conexão com ('127.0.0.1', 41416) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 59050)
-[SERVIDOR] Conexão com ('127.0.0.1', 59050) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 59058)
-[SERVIDOR] Conexão com ('127.0.0.1', 59058) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 59072)
-[SERVIDOR] Conexão com ('127.0.0.1', 59072) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 59088)
-[SERVIDOR] Conexão com ('127.0.0.1', 59088) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 59094)
-[SERVIDOR] Conexão com ('127.0.0.1', 59094) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 34906)
-[SERVIDOR] Conexão com ('127.0.0.1', 34906) encerrada.
-[SERVIDOR] Cliente conectado: ('127.0.0.1', 34912)
-[SERVIDOR] Conexão com ('127.0.0.1', 34912) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43734)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43736)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43752)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43764)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43772)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 43786)
+[SERVIDOR] Mensagem recebida: b'mario games talveis esteja vivo'
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 56938)
+[SERVIDOR] Conexão com ('127.0.0.1', 56938) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 56942)
+[SERVIDOR] Conexão com ('127.0.0.1', 56942) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 56950)
+[SERVIDOR] Conexão com ('127.0.0.1', 56950) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 56954)
+[SERVIDOR] Conexão com ('127.0.0.1', 56954) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 46808)
+[SERVIDOR] Conexão com ('127.0.0.1', 46808) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 46816)
+[SERVIDOR] Conexão com ('127.0.0.1', 46816) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 46832)
+[SERVIDOR] Conexão com ('127.0.0.1', 46832) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 44550)
+[SERVIDOR] Conexão com ('127.0.0.1', 44550) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 44562)
+[SERVIDOR] Conexão com ('127.0.0.1', 44562) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 44564)
+[SERVIDOR] Conexão com ('127.0.0.1', 44564) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 38394)
+[SERVIDOR] Conexão com ('127.0.0.1', 38394) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 38402)
+[SERVIDOR] Conexão com ('127.0.0.1', 38402) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 38408)
+[SERVIDOR] Conexão com ('127.0.0.1', 38408) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 38422)
+[SERVIDOR] Conexão com ('127.0.0.1', 38422) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 34684)
+[SERVIDOR] Conexão com ('127.0.0.1', 34684) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 34696)
+[SERVIDOR] Conexão com ('127.0.0.1', 34696) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 34700)
+[SERVIDOR] Conexão com ('127.0.0.1', 34700) encerrada.
+[SERVIDOR] Cliente conectado: ('127.0.0.1', 46230)
+[SERVIDOR] Conexão com ('127.0.0.1', 46230) encerrada.

@@ -10,7 +10,6 @@ def cliente(id_cliente, tempo, porta):
     try:
         cliente = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
         cliente.connect(('127.0.0.1', porta))
-        buffer = b'mario games talveis esteja vivo'
         
         cliente.sendall(buffer)
 
