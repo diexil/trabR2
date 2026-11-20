@@ -3,8 +3,14 @@ import sys
 import threading
 import time
 from datetime import datetime
+import builtins
+
 
 TAM_MAX = 1024*10
+
+def print(*args, **kwargs):
+    agora = datetime.now().strftime('%H:%M:%S')
+    builtins.print(f"[{agora}]", *args, **kwargs)
 
 def cliente(id_cliente, tempo, porta):
 
@@ -19,8 +25,8 @@ def cliente(id_cliente, tempo, porta):
         # se formos fazer o envio de mais de uma mensagem do mesmo cliente, vai ter que ter um loop aqui
 
         cliente.close()
-        agora = datetime.now().strftime('%H:%M:%S')
-        print(f"[{agora}] [CARGA] cliente {id_cliente} rodou por {tempo}s")
+        porta_servidor = resposta.decode()
+        print(f"[CARGA] cliente {id_cliente} rodou por {tempo}s (atendido pelo servidor {porta_servidor})")
 
     except Exception as e:
         print(f"[CARGA] cliente {id_cliente} erro: {e}")

@@ -1,13 +1,19 @@
 from asyncio import sleep
+from datetime import datetime
 import socket
 import sys
 import threading
 import time
+import builtins
 
 TAM_FILA = 50
 TAM_MAX = 1024*10
 
-def atende_conexao(connfd, cliente_addr):
+def print(*args, **kwargs):
+    agora = datetime.now().strftime('%H:%M:%S')
+    builtins.print(f"[{agora}]", *args, **kwargs)
+
+def atende_conexao(connfd, cliente_addr, porta):
 
     print(f"[SERVIDOR] Cliente conectado: {cliente_addr}")
 
@@ -28,7 +34,7 @@ def atende_conexao(connfd, cliente_addr):
 
             print(f"[SERVIDOR] terminei de processar o cliente {id_cliente}")
 
-            connfd.sendall(b'ok')
+            connfd.sendall(str(porta).encode())
 
     finally:
         connfd.close()
@@ -56,7 +62,7 @@ def main():
         connfd, cliente_addr = servidor.accept()
 
         # cria uma thread nova para a conexao nova, tudo que chegar dela vai ser processado em atende_conexao
-        threading.Thread(target=atende_conexao, args=(connfd, cliente_addr)).start()
+        threading.Thread(target=atende_conexao, args=(connfd, cliente_addr, porta)).start()
         pass
 
 
