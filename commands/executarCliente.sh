@@ -18,12 +18,12 @@ if [ "$MODO" = "1" ]; then
         ARGS="$ARGS $k $tempo"                   # id = k (sequencial)
         echo "   -> cliente id=$k, tempo=${tempo}s"
     done
-    echo "disparando: python3 src/client.py $PORTA_LB$ARGS"
-    python3 src/cliente.py $PORTA_LB $ARGS
+    echo "disparando: python3 ../src/client.py $PORTA_LB$ARGS"
+    python3 ../src/cliente.py $PORTA_LB $ARGS
 
 elif [ "$MODO" = "2" ]; then
     read -p "digite os pares <id tempo> (ex: 1 5 2 6): " ARGS
-    python3 src/cliente.py $PORTA_LB $ARGS
+    python3 ../src/cliente.py $PORTA_LB $ARGS
 
 else
     echo "opcao invalida"
