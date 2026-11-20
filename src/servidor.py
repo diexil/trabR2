@@ -25,7 +25,10 @@ def atende_conexao(connfd, cliente_addr, porta):
             if not buffer:
                 break
 
-            print(f"[SERVIDOR] Mensagem recebida: {buffer}")
+            tempo = int(buffer.decode().split()[1])
+            cliente = buffer.decode().split()[0]
+
+            print(f"[SERVIDOR] Mensagem recebida de {cliente} para dormir {tempo} segundos.")
 
             tempo = int(buffer.decode().split()[1])  # extrai o tempo da mensagem
             print(f"[SERVIDOR] dormindo por {tempo} segundos...")
@@ -35,7 +38,6 @@ def atende_conexao(connfd, cliente_addr, porta):
             print(f"[SERVIDOR] terminei de processar o cliente {id_cliente}")
 
             connfd.sendall(str(porta).encode())
-
     finally:
         connfd.close()
         print(f"[SERVIDOR] Conexão com {cliente_addr} encerrada.")
