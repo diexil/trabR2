@@ -3,7 +3,7 @@ import sys
 import time
 
 TAM_MAX = 1024*10
-INTERVALO = 2        
+INTERVALO = 3        
 TIMEOUT_SONDA = 1    
 
 def consulta_tabela(porta_tabela, msg):

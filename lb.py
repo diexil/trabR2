@@ -7,8 +7,6 @@ TAM_FILA = 50
 
 def repassa(origem, destino):
 
-    # recebe a solicitacao do cliente e envia para o servidor, e vice-versa
-
     try:
         while True:
             dados = origem.recv(TAM_MAX)
