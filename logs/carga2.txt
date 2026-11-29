@@ -1,6 +1,0 @@
-[17:52:53] [CARGA] cliente 7 rodou por 2s (atendido pelo servidor 9002)
-[17:52:53] [CARGA] cliente 8 rodou por 2s (atendido pelo servidor 9003)
-[17:52:55] [CARGA] cliente 9 rodou por 2s (atendido pelo servidor 9002)
-[17:52:55] [CARGA] cliente 10 rodou por 2s (atendido pelo servidor 9003)
-[17:52:57] [CARGA] cliente 11 rodou por 2s (atendido pelo servidor 9002)
-[17:52:57] [CARGA] cliente 12 rodou por 2s (atendido pelo servidor 9003)
