@@ -1,6 +1,7 @@
 import socket
 import sys
 import threading
+threading.stack_size(512 * 1024)
 import time
 from datetime import datetime
 import builtins

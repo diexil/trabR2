@@ -2,6 +2,7 @@ import socket
 import sys
 import threading
 
+threading.stack_size(512 * 1024)
 TAM_MAX = 1024 * 10
 TAM_FILA = 50
 
