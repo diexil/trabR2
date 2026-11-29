@@ -17,49 +17,49 @@ def repassa(origem, destino):
     except:
         pass
     finally:
-        origem.close()
-        destino.close()
+        for s in (origem, destino):
+            try:
+                s.shutdown(socket.SHUT_RDWR)
+            except:
+                pass
+            try:
+                s.close()
+            except:
+                pass
 
 
 def atende_cliente(conn_cliente, cliente_addr, porta_tabela, politica):
 
-    print(f"[LB] cliente conectado: {cliente_addr}")
+    print(f"[LB] cliente conectado: {cliente_addr}\n")
 
     # primeiro, pega a porta do servidor que vai atender esse cliente, consultando a tabela
     resposta = consulta_tabela(porta_tabela, f"ESCOLHER {politica}")
 
     if resposta == "NENHUM":
-        print(f"[LB] nenhum servidor disponível para {cliente_addr}")
+        print(f"[LB] nenhum servidor disponível para {cliente_addr}\n")
         conn_cliente.close()
         return
     else:
         ip, porta = resposta.split()
         porta = int(porta)
-        print(f"[LB] cliente {cliente_addr} será atendido pelo servidor {ip}:{porta}")
+        print(f"[LB] cliente {cliente_addr} será atendido pelo servidor {ip}:{porta}\n")
 
     # conecta no servidor
     conn_servidor = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-    conn_servidor.connect((ip, porta))
-
-    # cria as duas threads, um que recebe e outra que envia para uma conexao
-    t1 = threading.Thread(
-        target=repassa, args=(conn_cliente, conn_servidor)
-    )  # cliente → servidor
-    t2 = threading.Thread(
-        target=repassa, args=(conn_servidor, conn_cliente)
-    )  # servidor → cliente
-
-    # inicia as threads
-    t1.start()
-    t2.start()
-
-    # espera as threads terminarem
-    t1.join()
-    t2.join()
-
-    consulta_tabela(porta_tabela, f"DECREMENTAR {porta}")
-    print(f"[LB] conexão com {cliente_addr} finalizada")
+    try:
+        conn_servidor.connect((ip, porta))
+        t1 = threading.Thread(target=repassa, args=(conn_cliente, conn_servidor))
+        t2 = threading.Thread(target=repassa, args=(conn_servidor, conn_cliente))
+        t1.start(); t2.start()
+        t1.join(); t2.join()
+    except Exception as e:
+        print(f"[LB] falha ao atender {cliente_addr} no servidor {porta}: {e}\n")
+        conn_cliente.close()
+        conn_servidor.close()
+    finally:
+        consulta_tabela(porta_tabela, f"DECREMENTAR {porta}")
+        print(f"[LB] conexão com {cliente_addr} finalizada\n")
 
 
 def consulta_tabela(porta_tabela, msg):
@@ -88,7 +88,7 @@ def main():
 
     lb.bind(("", porta))
 
-    print(f"[LB] ouvindo na porta {porta}")
+    print(f"[LB] ouvindo na porta {porta}\n")
 
     lb.listen(TAM_FILA)
 

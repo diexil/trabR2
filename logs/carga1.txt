@@ -1,0 +1,6 @@
+[17:52:30] [CARGA] cliente 1 PERDEU o servidor (sem resposta)
+[17:52:30] [CARGA] cliente 4 PERDEU o servidor (sem resposta)
+[17:52:39] [CARGA] cliente 2 rodou por 12s (atendido pelo servidor 9002)
+[17:52:39] [CARGA] cliente 3 rodou por 12s (atendido pelo servidor 9003)
+[17:52:51] [CARGA] cliente 5 rodou por 12s (atendido pelo servidor 9002)
+[17:52:51] [CARGA] cliente 6 rodou por 12s (atendido pelo servidor 9003)

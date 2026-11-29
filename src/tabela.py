@@ -40,7 +40,9 @@ def decrementar(porta):
 
 
 def marcar_status(porta, status):
-
+    antigo = servidores[porta]["status"]
+    if antigo != status:
+        print(f"servidor {porta}: {antigo} -> {status}")
     servidores[porta]["status"] = status
 
 

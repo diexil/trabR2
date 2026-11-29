@@ -14,23 +14,17 @@ def print(*args, **kwargs):
 
 
 def cliente(id_cliente, tempo, porta):
-
     try:
-        cliente = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        cliente.connect(("127.0.0.1", porta))
+        conexao = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        conexao.connect(("127.0.0.1", porta))
+        conexao.sendall(f"{id_cliente} {tempo}".encode())
+        resposta = conexao.recv(TAM_MAX)
+        conexao.close()
 
-        cliente.sendall(f"{id_cliente} {tempo}".encode())
-
-        resposta = cliente.recv(TAM_MAX)
-
-        # se formos fazer o envio de mais de uma mensagem do mesmo cliente, vai ter que ter um loop aqui
-
-        cliente.close()
-        porta_servidor = resposta.decode()
-        print(
-            f"[CARGA] cliente {id_cliente} rodou por {tempo}s (atendido pelo servidor {porta_servidor})"
-        )
-
+        if not resposta:
+            print(f"[CARGA] cliente {id_cliente} PERDEU o servidor (sem resposta)")
+        else:
+            print(f"[CARGA] cliente {id_cliente} rodou por {tempo}s (atendido pelo servidor {resposta.decode()})")
     except Exception as e:
         print(f"[CARGA] cliente {id_cliente} erro: {e}")
 

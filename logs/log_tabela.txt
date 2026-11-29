@@ -1,1 +1,2 @@
 [TABELA] ouvindo na porta 7000
+servidor 9001: UP -> DOWN

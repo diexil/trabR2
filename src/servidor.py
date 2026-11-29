@@ -1,8 +1,6 @@
-from asyncio import sleep
 from datetime import datetime
 import socket
 import sys
-import threading
 import time
 import builtins
 
@@ -16,36 +14,33 @@ def print(*args, **kwargs):
 
 
 def atende_conexao(connfd, cliente_addr, porta):
-
-    print(f"[SERVIDOR] Cliente conectado: {cliente_addr}")
-
     try:
         while True:
-            # Recebe dados do cliente, obs essa funcao eh bloqueante
-            buffer = connfd.recv(TAM_MAX)
+            buffer = connfd.recv(TAM_MAX)   # bloqueante
 
             if not buffer:
+                print(f"[SERVIDOR {porta}] sonda do monitor")   # conexao sem dados
                 break
 
-            tempo = int(buffer.decode().split()[1])
-            cliente = buffer.decode().split()[0]
+            partes = buffer.decode().split()
 
-            print(
-                f"[SERVIDOR] Mensagem recebida de {cliente} para dormir {tempo} segundos."
-            )
+            if len(partes) < 2 or not partes[1].isdigit():
+                print(f"[SERVIDOR {porta}] mensagem invalida ignorada: {buffer!r}")
+                break
 
-            tempo = int(buffer.decode().split()[1])  # extrai o tempo da mensagem
-            print(f"[SERVIDOR] dormindo por {tempo} segundos...")
-            time.sleep(tempo)  # simula o processamento da mensagem
-            id_cliente = buffer.decode().split()[0]  # extrai o id do cliente
+            id_cliente = partes[0]
+            tempo = int(partes[1])
 
-            print(f"[SERVIDOR] terminei de processar o cliente {id_cliente}")
+            print(f"[SERVIDOR {porta}] recebi o cliente {id_cliente}, dormindo {tempo}s...")
+            time.sleep(tempo)   # simula o processamento
+            print(f"[SERVIDOR {porta}] terminei o cliente {id_cliente}")
 
             connfd.sendall(str(porta).encode())
+
+    except Exception as e:
+        print(f"[SERVIDOR {porta}] erro na conexao: {e}")
     finally:
         connfd.close()
-        print(f"[SERVIDOR] Conexão com {cliente_addr} encerrada.")
-
 
 def main():
 
@@ -55,24 +50,16 @@ def main():
 
     porta = int(sys.argv[1])
 
-    # Cria socket TCP (IPv4 + TCP)
     servidor = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     servidor.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-
     servidor.bind(("", porta))
-
     servidor.listen(TAM_FILA)
 
-    print(f"[servidor] ouvindo na porta {porta}")
+    print(f"[SERVIDOR {porta}] ouvindo na porta {porta}")
 
     while True:
         connfd, cliente_addr = servidor.accept()
-
-        # cria uma thread nova para a conexao nova, tudo que chegar dela vai ser processado em atende_conexao
-        threading.Thread(
-            target=atende_conexao, args=(connfd, cliente_addr, porta)
-        ).start()
-        pass
+        atende_conexao(connfd, cliente_addr, porta)   # sem thread: processa em serie
 
 
 if __name__ == "__main__":
