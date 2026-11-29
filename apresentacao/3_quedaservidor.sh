@@ -2,6 +2,8 @@
 cd "$(dirname "$0")/../commands" || exit 1
 titulo() { echo -e "\033[1;34m> $1\033[0m"; }
 
+# esse script simula a queda de um servidor, e mostra como o LB detecta a queda e redireciona os clientes para os servidores restantes.
+
 ./matarTudo.sh >/dev/null 2>&1
 ./iniciar.sh 3 LC
 sleep 2

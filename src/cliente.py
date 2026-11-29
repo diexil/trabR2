@@ -23,6 +23,8 @@ def cliente(id_cliente, tempo, porta):
 
         if not resposta:
             print(f"[CARGA] cliente {id_cliente} PERDEU o servidor (sem resposta)")
+        elif resposta == b"NENHUM":
+            print(f"[CARGA] cliente {id_cliente} REJEITADO (nenhum servidor disponivel)")
         else:
             print(f"[CARGA] cliente {id_cliente} rodou por {tempo}s (atendido pelo servidor {resposta.decode()})")
     except Exception as e:

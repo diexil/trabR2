@@ -36,7 +36,12 @@ def atende_cliente(conn_cliente, cliente_addr, porta_tabela, politica):
     resposta = consulta_tabela(porta_tabela, f"ESCOLHER {politica}")
 
     if resposta == "NENHUM":
-        print(f"[LB] nenhum servidor disponível para {cliente_addr}\n")
+        print(f"[LB] nenhum servidor disponível para {cliente_addr}")
+        try:
+            conn_cliente.recv(TAM_MAX)
+            conn_cliente.sendall(b"NENHUM")
+        except Exception:
+            pass
         conn_cliente.close()
         return
     else:

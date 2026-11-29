@@ -2,4 +2,3 @@
 servidor 9001: UP
 servidor 9002: UP
 servidor 9003: UP
-servidor 9001: DOWN
