@@ -1,38 +1,74 @@
 [LB] ouvindo na porta 8080
 
-[LB] cliente conectado: ('127.0.0.1', 41340)
+[LB] cliente conectado: ('127.0.0.1', 42596)
 
-[LB] cliente conectado: ('127.0.0.1', 41356)
+[LB] cliente conectado: ('127.0.0.1', 42604)
 
-[LB] cliente conectado: ('127.0.0.1', 41372)
-
-[LB] cliente ('127.0.0.1', 41340) será atendido pelo servidor 127.0.0.1:9002
-
-[LB] cliente ('127.0.0.1', 41356) será atendido pelo servidor 127.0.0.1:9003
-
-[LB] cliente conectado: ('127.0.0.1', 41384)
-
-[LB] cliente ('127.0.0.1', 41372) será atendido pelo servidor 127.0.0.1:9001
-[LB] cliente conectado: ('127.0.0.1', 41392)
+[LB] cliente conectado: ('127.0.0.1', 42606)
+[LB] cliente ('127.0.0.1', 42596) será atendido pelo servidor 127.0.0.1:9001
 
 
-[LB] cliente conectado: ('127.0.0.1', 41396)
-[LB] cliente ('127.0.0.1', 41384) será atendido pelo servidor 127.0.0.1:9002
+[LB] cliente ('127.0.0.1', 42604) será atendido pelo servidor 127.0.0.1:9002
+
+[LB] cliente conectado: ('127.0.0.1', 42608)
+
+[LB] cliente ('127.0.0.1', 42606) será atendido pelo servidor 127.0.0.1:9003
+
+[LB] cliente conectado: ('127.0.0.1', 42620)
+[LB] cliente ('127.0.0.1', 42608) será atendido pelo servidor 127.0.0.1:9001
 
 
-[LB] cliente ('127.0.0.1', 41392) será atendido pelo servidor 127.0.0.1:9003
+[LB] cliente conectado: ('127.0.0.1', 42626)
 
-[LB] cliente ('127.0.0.1', 41396) será atendido pelo servidor 127.0.0.1:9001
+[LB] cliente ('127.0.0.1', 42620) será atendido pelo servidor 127.0.0.1:9002
+[LB] cliente conectado: ('127.0.0.1', 42630)
 
-[LB] conexão com ('127.0.0.1', 41356) finalizada
 
-[LB] conexão com ('127.0.0.1', 41340) finalizada
+[LB] cliente conectado: ('127.0.0.1', 42638)
+[LB] cliente ('127.0.0.1', 42626) será atendido pelo servidor 127.0.0.1:9003
 
-[LB] conexão com ('127.0.0.1', 41372) finalizada
 
-[LB] conexão com ('127.0.0.1', 41384) finalizada
+[LB] cliente ('127.0.0.1', 42630) será atendido pelo servidor 127.0.0.1:9001
 
-[LB] conexão com ('127.0.0.1', 41392) finalizada
+[LB] cliente conectado: ('127.0.0.1', 42652)
 
-[LB] conexão com ('127.0.0.1', 41396) finalizada
+[LB] cliente conectado: ('127.0.0.1', 42664)
+[LB] cliente ('127.0.0.1', 42638) será atendido pelo servidor 127.0.0.1:9002
+
+
+[LB] cliente conectado: ('127.0.0.1', 42680)
+
+[LB] cliente ('127.0.0.1', 42652) será atendido pelo servidor 127.0.0.1:9003
+
+[LB] cliente conectado: ('127.0.0.1', 42684)
+
+[LB] cliente ('127.0.0.1', 42664) será atendido pelo servidor 127.0.0.1:9001
+[LB] cliente ('127.0.0.1', 42680) será atendido pelo servidor 127.0.0.1:9002
+
+
+[LB] cliente ('127.0.0.1', 42684) será atendido pelo servidor 127.0.0.1:9003
+
+[LB] conexão com ('127.0.0.1', 42596) finalizada
+
+[LB] conexão com ('127.0.0.1', 42606) finalizada
+[LB] conexão com ('127.0.0.1', 42604) finalizada
+
+
+[LB] conexão com ('127.0.0.1', 42608) finalizada
+
+[LB] conexão com ('127.0.0.1', 42626) finalizada
+
+[LB] conexão com ('127.0.0.1', 42620) finalizada
+
+[LB] conexão com ('127.0.0.1', 42630) finalizada
+
+[LB] conexão com ('127.0.0.1', 42652) finalizada
+
+[LB] conexão com ('127.0.0.1', 42638) finalizada
+
+[LB] conexão com ('127.0.0.1', 42664) finalizada
+
+[LB] conexão com ('127.0.0.1', 42684) finalizada
+
+[LB] conexão com ('127.0.0.1', 42680) finalizada
 
